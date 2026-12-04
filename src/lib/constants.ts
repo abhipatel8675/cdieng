@@ -331,18 +331,15 @@ export const PROJECT_CATEGORIES: ProjectCategory[] = [
 ];
 
 export const CLIENT_NAMES: string[] = [
-  "Hilton Worldwide",
-  "Marriott International",
   "Denny's Restaurants",
   "Wendy's Company",
-  "Chevron Corporation",
-  "Fender Musical Instruments",
   "85°C Daily Cafe",
-  "CBRE Group",
-  "Honeywell",
-  "Vanguard Development",
-  "Southern California Edison",
-  "Apex Investments",
+  "Los Angeles 777 Tower",
+  "San Diego Procopio Building",
+  "Jamba Juice",
+  "Arby's",
+  "DoubleTree",
+  "Embassy Suites by Hilton",
 ];
 
 export const COMPANY_INFO = {

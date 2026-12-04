@@ -1,24 +1,31 @@
 const PRINCIPALS = [
   {
-    initials: "CEO",
-    name: "David Chen",
+    initials: "JL",
+    name: "Jason Li",
     title: "Chief Executive Officer",
     image: "/images/leadership/leader-ceo.jpg",
-    bio: "David has over 20 years of experience in Southern California real estate development. He oversees the firm's strategic direction, land acquisitions, and joint-venture partnerships, ensuring that every project aligns with the group's integrated vision.",
+    bio: "Jason has over 15 years of experience in Southern California real estate development. He oversees the firm's strategic direction, land acquisitions, and joint-venture partnerships, ensuring that every project aligns with the group's integrated vision.",
   },
   {
-    initials: "CFO",
-    name: "Sarah Johnston",
-    title: "Chief Financial Officer / Secretary",
-    image: "/images/leadership/leader-cfo.jpg",
-    bio: "Sarah manages the financial operations, project capitalization, and investor relations for TianCheng. With a background in institutional real estate finance, she structures capital for projects from feasibility through post-occupancy delivery.",
-  },
-  {
-    initials: "DIR",
-    name: "Marcus Vance",
-    title: "Director of Construction & Design",
+    initials: "JY",
+    name: "Jeremy Yeh",
+    title: "Director of Construction",
     image: "/images/leadership/leader-dir.jpg",
-    bio: "Marcus leads our design and construction teams. A licensed general contractor and structural specialist, he ensures that design concepts transition seamlessly into quality, buildable structures delivered on-schedule.",
+    bio: "Jeremy leads our construction teams. A licensed general contractor and structural specialist, he ensures that projects under construction comply with the up-to-date code sections and are delivered on schedule and within clients' budgets.",
+  },
+  {
+    initials: "SS",
+    name: "Steven Shi",
+    title: "Director of Architecture",
+    image: "",
+    bio: "Steven leads our design teams. A design and construction specialist, he ensures that design concepts transition seamlessly into quality, buildable structures.",
+  },
+  {
+    initials: "MS",
+    name: "Mars Song",
+    title: "Senior Project Manager",
+    image: "",
+    bio: "Mars manages and oversees our complex building projects from preconstruction through closeout, managing schedules and coordinating among our clients, government agencies, subcontractors, and junior project staff.",
   },
 ];
 
