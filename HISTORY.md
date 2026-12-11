@@ -19,6 +19,10 @@ Next.js 16 + Tailwind CSS v4 site. Originally built as a clone of cdieng.com (CD
 
 ## Session Log
 
+### 2026-12-11
+**Changed**
+- `LeadershipProfile.tsx` — removed headshots for Jason Li and Jeremy Yeh; all four leaders now show the initials circle.
+- Deployment: live site `www.tcdg.us` is on Steven's Vercel account (project `cdieng`, Hobby, no Git connected); deployed manually with `vercel --prod` while logged in as Steven. Pushing to GitHub does not update the live site.
 ### 2026-12-04
 **Changed** (per `Company Website Changes.docx`)
 - `src/lib/constants.ts` — `CLIENT_NAMES` now: Denny's Restaurants, Wendy's Company, 85°C Daily Cafe, Los Angeles 777 Tower, San Diego Procopio Building, Jamba Juice, Arby's, DoubleTree, Embassy Suites by Hilton (struck-out names removed).

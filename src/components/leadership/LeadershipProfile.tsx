@@ -3,14 +3,14 @@ const PRINCIPALS = [
     initials: "JL",
     name: "Jason Li",
     title: "Chief Executive Officer",
-    image: "/images/leadership/leader-ceo.jpg",
+    image: "",
     bio: "Jason has over 15 years of experience in Southern California real estate development. He oversees the firm's strategic direction, land acquisitions, and joint-venture partnerships, ensuring that every project aligns with the group's integrated vision.",
   },
   {
     initials: "JY",
     name: "Jeremy Yeh",
     title: "Director of Construction",
-    image: "/images/leadership/leader-dir.jpg",
+    image: "",
     bio: "Jeremy leads our construction teams. A licensed general contractor and structural specialist, he ensures that projects under construction comply with the up-to-date code sections and are delivered on schedule and within clients' budgets.",
   },
   {
